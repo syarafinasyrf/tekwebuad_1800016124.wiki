@@ -1,4 +1,12 @@
 Welcome to the tekwebuad_1800016124 wiki!
+2. - Node js adalah suatu perangkat lunak yang kerap digunakan untuk mengembangkan aplikasi berbasis web dengan bahasa pemrograman Javascript. Perbedaan antara JavaScript dan node js dapat terlihat dari fungsinya. Javascript merupakan bahasa pemrograman yang dapat berfungsi pada sisi pengguna (browser), sedangkan Node.JS bertugas untuk melengkapi Javascript agar dapat berjalan pada sisi server.
+Kelebihan Menggunakan Node.js : 
+1.Perangkat lunak ini menggunakan bahasa pemrograman Javascript yang cukup populer di kalangan developer
+2.Dapat menangani ribuan koneksi secara bersamaan dengan sumber daya yang terbatas
+3.Sangat diandalkan dan sering dipakai untuk mengembangkan aplikasi real-time
+4.Perangkat lunak ini merupakan bersifat open source
+5.Meminimalisir kesalahan antara pemrograman di sisi server dan sisi client karena menggunakan bahasa pemrograman yang sama yaitu Javascript.
+-OS perangkat yang di pakai : Windows 10 - 64bit
 ![image](https://user-images.githubusercontent.com/62319661/76929010-a57ec600-6915-11ea-886c-5c7aa086572f.png)
 ![image](https://user-images.githubusercontent.com/62319661/76929261-43729080-6916-11ea-88f8-c552ea78da4e.png)
 ![image](https://user-images.githubusercontent.com/62319661/76929278-4e2d2580-6916-11ea-8987-bcba9d581ab6.png)
